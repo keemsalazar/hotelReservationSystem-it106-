@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HRS Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+ <h1 class="logo">HRS</h1>
+ <ul>
+  <li><a href="#home">HOME</a></li>
+  <li><a href="#rooms">ROOMS</a></li>
+  <li><a href="#luxury">LUXURY</a></li>
+  <li><a href="#reviews">REVIEWS</a></li>
+  <li><a href="#booking">BOOKING</a></li>
+ </ul>
+</nav>
+
+  <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2>Enjoy Your<br>Dream Vacation</h2>
+            <p>
+                <strong>HRS: Hotel Reservation System</strong> is an online platform designed to help customers easily book rooms anytime and anywhere. The system allows users to view available rooms, check prices, select their preferred room type, and make reservations quickly and securely.
+                <br><br>
+                Our goal is to provide a convenient, reliable, and user-friendly reservation experience for guests while helping hotel staff manage bookings efficiently.
+            </p>
+            <a href="#rooms" class="btn">Choose Room</a>
+        </div>
+
+        <div class="hero-info">
+            <div class="box">
+                <div class="box-icon">🕘</div>
+                <div>
+                    <h3>OPENING TIMES</h3>
+                    <p>Monday - Friday 8:00 am - 11:00 pm</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-icon">📍</div>
+                <div>
+                    <h3>OUR LOCATION</h3>
+                    <p>Ampayon, Butuan City</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-icon">🎧</div>
+                <div>
+                    <h3>CUSTOMER SUPPORT</h3>
+                    <p>+63 9567 983 871</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rooms" class="rooms">
+        <div class="rooms-overlay"></div>
+        <div class="container">
+            <h2 class="section-title">OUR ROOMS</h2>
+            <div class="room-grid">
+                <article class="room-card">
+                    <img src="sroom.jpg" alt="Standard Room">
+                    <div class="room-meta">1–2 Guests</div>
+                    <div class="room-body">
+                        <h3>Standard Room</h3>
+                        <p>The Standard Room is a comfortable and affordable option designed for guests who need a simple place to rest. It includes basic amenities such as air conditioning, television, and a private bathroom.</p>
+                        <a href="#booking" class="room-cta">BOOK NOW for ₱1,200 per night <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="room-card">
+                    <img src="droom.jpg" alt="Deluxe Room">
+                    <div class="room-meta">2–3 Guests</div>
+                    <div class="room-body">
+                        <h3>Deluxe Room</h3>
+                        <p>The Deluxe Room offers more space and improved comfort with modern furnishings and additional amenities. It is perfect for guests who want a relaxing and enjoyable stay.</p>
+                        <a href="#booking" class="room-cta">BOOK NOW for ₱1,800 per night <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="room-card">
+                    <img src="proom.jpg" alt="Premier Room">
+                    <div class="room-meta">3–4 Guests</div>
+                    <div class="room-body">
+                        <h3>Premier Room</h3>
+                        <p>The Premier Room provides a spacious and elegant environment with upgraded features and a comfortable seating area. It is ideal for families or guests who want extra comfort.</p>
+                        <a href="#booking" class="room-cta">BOOK NOW for ₱2,500 per night <span>→</span></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="luxury" class="luxury">
+        <div class="container luxury-container">
+            <div class="luxury-grid">
+                <div class="luxury-images">
+                    <div class="luxury-img luxury-img-1">
+                        <img src="lux.jpg" alt="Luxury Room Interior">
+                    </div>
+                    <div class="luxury-img luxury-img-2">
+                        <img src="lux2.jpg" alt="Luxury Room View">
+                    </div>
+                </div>
+                <div class="luxury-copy">
+                    <h2>The Luxury You’ll Remember</h2>
+                    <p>The Luxury Room offers premium comfort with elegant design, spacious interiors, and high-end amenities. It is perfect for families or guests who want the best hotel experience.</p>
+                    <a href="#booking" class="btn luxury-btn">BOOK NOW for ₱3,500 per night <span>→</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2 class="section-title">BOOK YOUR STAY</h2>
+            <div class="booking-grid">
+                <div class="booking-info">
+                    <h3>Reserve your room now</h3>
+                    <p>Fill out your details below and our team will contact you to confirm your reservation. All fields except special requests are required.</p>
+                    <ul>
+                        <li>Fast and easy online booking</li>
+                        <li>Secure payment options</li>
+                        <li>Special requests handled with care</li>
+                    </ul>
+                </div>
+                <div class="booking-form-card">
+                    <form class="booking-form" id="bookingForm">
+                        <div class="form-row">
+                            <input type="text" name="firstName" placeholder="First Name" required>
+                            <input type="text" name="lastName" placeholder="Last Name" required>
+                        </div>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                        <input type="tel" name="phone" placeholder="Phone Number" required>
+                       <select name="roomType" required>
+                     <option value="">Select Room</option>
+                  <option value="Standard Room">Standard Room</option>
+                 <option value="Deluxe Room">Deluxe Room</option>
+                  <option value="Premier Room">Premier Room</option>
+                   <option value="Luxury Room">Luxury Room</option>
+                    </select>
+                        <select name="paymentMode" required>
+                            <option value="">Select payment mode</option>
+                            <option value="Credit Card">Credit Card</option>
+                            <option value="GCash">GCash</option>
+                            <option value="PayPal">PayPal</option>
+                            <option value="Bank Transfer">Bank Transfer</option>
+                        </select>
+                       <button type="submit" class="btn">CONFIRM BOOKING</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section id="manage" class="booking">
+    <div class="container">
+        <h2 class="section-title">MANAGE BOOKINGS</h2>
+
+       <button onclick="exportXML()" class="btn">EXPORT XML REPORT</button>
+        <button onclick="runBackup()" class="btn">RUN SYSTEM MAINTENANCE</button>
+
+        <table id="bookingTable" border="1" style="width:100%; color:white;">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>RoomType</th>
+                    <th>Payment</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</section>
+
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">GUEST REVIEWS</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Outstanding service and beautiful rooms! The staff was incredibly friendly and attentive to our needs. We had an amazing stay!"</p>
+                    <p class="review-author">- Maria Santos</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"The luxury room exceeded our expectations. The view was breathtaking and the amenities were top-notch. Highly recommended!"</p>
+                    <p class="review-author">- John Torres</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"Great location and comfortable rooms. The breakfast buffet was delicious. Would definitely come back again."</p>
+                    <p class="review-author">- Sarah Cruz</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="feedback-toast booking-toast" id="bookingToast">Thank you for your booking! Our team will contact you soon to confirm your reservation.</div>
+<script>
+    let currentEditId = null;
+
+const bookingForm = document.getElementById('bookingForm');
+
+/* ===== CREATE / UPDATE ===== */
+bookingForm.addEventListener('submit', async function(e) {
+    e.preventDefault();
+
+    const formData = new FormData(bookingForm);
+
+    const data = {
+        firstName: formData.get('firstName'),
+        lastName: formData.get('lastName'),
+        email: formData.get('email'),
+        phone: formData.get('phone'),
+        roomType: formData.get('roomType'),
+        paymentMode: formData.get('paymentMode')
+    };
+
+    if (currentEditId) {
+        await fetch(`http://localhost:3000/book/${currentEditId}`, {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+        });
+        currentEditId = null;
+    } else {
+        await fetch('http://localhost:3000/book', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+        });
+    }
+
+    bookingForm.reset();
+    loadBookings();
+});
+
+/* ===== LOAD ===== */
+async function loadBookings() {
+    const res = await fetch('http://localhost:3000/bookings');
+    const data = await res.json();
+
+    const table = document.querySelector('#bookingTable tbody');
+    table.innerHTML = "";
+
+    data.forEach(b => {
+        table.innerHTML += `
+        <tr>
+            <td>${b.firstName} ${b.lastName}</td>
+            <td>${b.email}</td>
+            <td>${b.phone}</td>
+            <td>${b.roomType}</td>
+            <td>${b.paymentMode}</td>
+            <td>
+                <button onclick="editBooking(${b.id})">Edit</button>
+                <button onclick="deleteBooking(${b.id})">Delete</button>
+            </td>
+        </tr>`;
+    });
+}
+
+/* ===== EDIT ===== */
+async function editBooking(id) {
+    const res = await fetch('http://localhost:3000/bookings');
+    const data = await res.json();
+
+    const b = data.find(x => x.id == id);
+
+    document.querySelector('[name="firstName"]').value = b.firstName;
+    document.querySelector('[name="lastName"]').value = b.lastName;
+    document.querySelector('[name="email"]').value = b.email;
+    document.querySelector('[name="phone"]').value = b.phone;
+    document.querySelector('[name="roomType"]').value = b.roomType;
+    document.querySelector('[name="paymentMode"]').value = b.paymentMode;
+
+    currentEditId = id;
+}
+
+/* ===== DELETE ===== */
+async function deleteBooking(id) {
+    await fetch(`http://localhost:3000/book/${id}`, {
+        method: 'DELETE'
+    });
+    loadBookings();
+}
+
+function exportXML() {
+    fetch('http://localhost:3000/export-xml')
+        .then(res => res.text())
+        .then(msg => {
+            alert(msg);
+            window.open('data.xml');
+        });
+}
+
+function runBackup() {
+    fetch('http://localhost:4000/backup')
+        .then(res => res.text())
+        .then(msg => alert(msg));
+}
+/* AUTO LOAD */
+loadBookings();
+</script>
+</body>
+</html>

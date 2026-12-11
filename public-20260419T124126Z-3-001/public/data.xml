@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+<bookings generated="4/19/2026, 6:46:17 PM">
+
+<booking>
+    <firstName>Eunice</firstName>
+    <lastName>Atega</lastName>
+    <email>morgadezeunice@gmail.com</email>
+    <phone>09454337557</phone>
+    <room>Luxury Room</room>
+    <payment>Credit Card</payment>
+</booking>
+</bookings>

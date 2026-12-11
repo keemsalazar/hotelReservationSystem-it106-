@@ -1,0 +1,13 @@
+{
+  "bookings": [
+    {
+      "id": 1776594614637,
+      "firstName": "Eunice",
+      "lastName": "Atega",
+      "email": "morgadezeunice@gmail.com",
+      "phone": "09454337557",
+      "roomType": "Luxury Room",
+      "paymentMode": "Credit Card"
+    }
+  ]
+}
